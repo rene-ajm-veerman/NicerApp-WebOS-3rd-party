@@ -1,0 +1,17 @@
+REGEDIT4
+
+[HKEY_CLASSES_ROOT\.ico]
+@="icofile"
+
+[HKEY_CLASSES_ROOT\icofile]
+@="Icon"
+
+[HKEY_CLASSES_ROOT\icofile\DefaultIcon]
+@="%1"
+
+[HKEY_CLASSES_ROOT\icofile\shell]
+@="open"
+
+[HKEY_CLASSES_ROOT\icofile\shell\open]
+"EditFlags"=hex:01,00,00,00
+
